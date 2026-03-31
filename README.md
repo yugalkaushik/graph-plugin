@@ -1,5 +1,5 @@
 # Joplin AI Note Graph (GSoC 2026 PoC)
-Preview:
+Preview: https://drive.google.com/file/d/13KH5ixCPyDgTTW5PwqZC9oxHtKTYbn8v/view?usp=sharing
 
 This plugin provides a beautifully rendered, interactive, native-themed graph of your Joplin knowledge base. Instead of solely relying on explicit backlinks (`:/id`), it uses Google's **Gemini embeddings model** locally cached via an SQLite database to dynamically calculate the semantic similarity between all your notes. 
 
